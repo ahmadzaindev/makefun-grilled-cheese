@@ -1,8 +1,8 @@
 # makefun-grilled-cheese
 
-![make.fun competition](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b.svg)
-![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/ahmadzaindev/makefun-grilled-cheese/rank.svg)
-![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/ahmadzaindev/makefun-grilled-cheese/reward.svg)
+[![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b.svg)](https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+[![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/ahmadzaindev/makefun-grilled-cheese/rank.svg)](https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+[![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/ahmadzaindev/makefun-grilled-cheese/reward.svg)](https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
 
 A stdlib-only Python program that scores five one-sentence grilled cheese recipes on bread, cheese blend, fat on the crust, low-and-slow timing, and one memorable trick, then writes the winner to entry.txt.
 
